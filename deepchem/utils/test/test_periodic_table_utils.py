@@ -2,7 +2,7 @@
 Tests for DFT Periodic Table Utilities.
 """
 try:
-    from deepchem.utils.periodictable_utils import get_atomz, get_atom_mass, get_period
+    from deepchem.utils.periodic_table_utils import get_atomz, get_atom_mass, get_period
     has_torch = True
 except:
     has_torch = False
